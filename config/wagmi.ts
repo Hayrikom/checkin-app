@@ -6,6 +6,6 @@ export const config = createConfig({
   chains: [base],
   connectors: [injected()],
   transports: {
-    [base.id]: http('https://base.llamarpc.com'),
+    [base.id]: http('https://mainnet.base.org'),
   },
 })
